@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>السندباد | حكايات وقنوات وخدمات فيديو</title>
+<meta name="description" content="السندباد: بيت يلم قنوات الحكايات الغريبة، وخدمات مونتاج وترجمة وتفريغ وكتابة سكريبت.">
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:'Kufi';src:url('Kufi-Black.ttf') format('truetype');font-weight:900;font-display:swap}
+@font-face{font-family:'Kufi';src:url('Kufi-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:'Naskh';src:url('Naskh-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Naskh';src:url('Naskh-SemiBold.ttf') format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:'Latin';src:url('Latin-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Latin';src:url('Latin-SemiBold.ttf') format('truetype');font-weight:600;font-display:swap}
+:root{
+  --cream:#F6F1E5; --cream-2:#FBF8F0; --ink:#0E2136; --ink-soft:#3C4C60;
+  --sand:#D8A75B; --sand-deep:#B98A3F; --teal:#2C8A83; --line:rgba(14,33,54,.14);
+  --max:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Naskh','Latin',serif;font-size:19px;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand-name,.kufi{font-family:'Kufi',sans-serif;font-weight:900;line-height:1.25;letter-spacing:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+img{max-width:100%;display:block}
+.en{display:none}
+html[data-lang="en"] .ar{display:none}
+html[data-lang="en"] .en{display:block}
+html[data-lang="en"] body{font-family:'Latin',sans-serif;line-height:1.7}
+html[data-lang="en"] h1,html[data-lang="en"] h2,html[data-lang="en"] h3{font-family:'Latin',sans-serif;font-weight:600;letter-spacing:-0.01em;line-height:1.15}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(246,241,229,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand img{width:34px;height:34px;border-radius:9px}
+.brand-name{font-family:'Kufi',sans-serif;font-weight:900;font-size:21px;letter-spacing:0}
+nav{display:flex;align-items:center;gap:26px;font-size:16px;color:var(--ink-soft)}
+nav a:hover{color:var(--ink)}
+.lang{border:1px solid var(--line);background:transparent;color:var(--ink);font-family:'Latin',sans-serif;font-size:13px;font-weight:600;letter-spacing:.12em;padding:7px 12px;border-radius:999px;cursor:pointer}
+.lang:hover{border-color:var(--ink)}
+@media(max-width:720px){nav{display:none}.brand img{width:30px;height:30px}
+.brand-name{font-size:18px}}
+
+/* hero */
+.hero{padding:72px 0 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.eyebrow{font-family:'Latin',sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:var(--sand-deep);margin-bottom:18px}
+.hero h1{font-size:56px;margin-bottom:20px}
+.hero p.lede{font-size:21px;color:var(--ink-soft);max-width:34ch}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-family:'Kufi',sans-serif;font-weight:700;font-size:15px;border:1px solid transparent;transition:.18s}
+.btn-solid{background:var(--ink);color:var(--cream)}
+.btn-solid:hover{background:#16283d}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:rgba(14,33,54,.05)}
+html[data-lang="en"] .btn{font-family:'Latin',sans-serif;font-weight:600;letter-spacing:.01em}
+.collage{position:relative;height:360px}
+.collage figure{position:absolute;background:var(--cream-2);padding:9px 9px 14px;border:1px solid var(--line);box-shadow:0 10px 26px rgba(14,33,54,.12)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .c1{width:70%;top:0;right:0;transform:rotate(2.2deg);z-index:2}
+.collage .c2{width:58%;bottom:2%;left:0;transform:rotate(-3.4deg);z-index:3}
+.collage .c3{width:44%;bottom:4%;right:2%;transform:rotate(1.6deg);z-index:4}
+.collage figure{aspect-ratio:16/9}
+@media(max-width:880px){.hero{grid-template-columns:1fr;gap:36px;padding:44px 0 40px}.hero h1{font-size:38px}.collage{height:260px;order:2}}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:34px;border-top:1px solid var(--line);padding-top:26px}
+.sec-head h2{font-size:30px}
+.sec-head span{font-family:'Latin',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--sand-deep)}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.about p{color:var(--ink-soft);margin-bottom:16px}
+.about .facts{list-style:none;display:grid;gap:12px;font-size:17px}
+.about .facts li{padding-inline-start:22px;position:relative;color:var(--ink-soft)}
+.about .facts li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--sand)}
+@media(max-width:880px){.about{grid-template-columns:1fr;gap:28px}}
+
+/* channels */
+.chans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.chan{background:var(--cream-2);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:16px}
+.chan-top{display:flex;align-items:center;gap:12px}
+.chan-top img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.chan h3{font-size:19px;line-height:1.3}
+.chan .sub{font-family:'Latin',sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sand-deep);margin-top:3px}
+.chan p{font-size:17px;color:var(--ink-soft);min-height:56px}
+.chan .shots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chan .shots img{border-radius:8px;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.chan .go{margin-top:auto;font-family:'Kufi',sans-serif;font-size:14px;font-weight:700;color:var(--ink);border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between;align-items:center}
+.chan .go a:hover{color:var(--sand-deep)}
+html[data-lang="en"] .chan .go{font-family:'Latin',sans-serif;font-weight:600}
+@media(max-width:880px){.chans{grid-template-columns:1fr}}
+
+/* services */
+.serv{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.serv-item{padding:26px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:20px}
+.serv-item .num{font-family:'Latin',sans-serif;font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--sand-deep);padding-top:6px}
+.serv-item h3{font-size:20px;margin-bottom:6px}
+.serv-item p{font-size:17px;color:var(--ink-soft)}
+@media(max-width:880px){.serv{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--ink);color:var(--cream);border-radius:22px;padding:52px 44px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center}
+.contact h2{font-size:32px;margin-bottom:12px}
+.contact p{color:rgba(246,241,229,.78);font-size:18px;max-width:44ch}
+.contact .btns{margin-top:0;flex-direction:column;align-items:stretch;min-width:260px}
+.contact .btn-ghost{border-color:rgba(246,241,229,.5);color:var(--cream)}
+.contact .btn-ghost:hover{background:rgba(246,241,229,.08)}
+@media(max-width:880px){.contact{grid-template-columns:1fr;padding:36px 26px}}
+
+footer{padding:34px 0 44px;color:var(--ink-soft);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer .mark{width:26px;height:26px;border-radius:7px}
+.note{font-size:13px;color:var(--ink-soft);opacity:.85}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="السندباد"><img src="mark.png" alt=""><span class="brand-name">السندباد</span></a>
+    <nav>
+      <a href="#about" class="ar">مين السندباد</a><a href="#about" class="en">About</a>
+      <a href="#channels" class="ar">القنوات</a><a href="#channels" class="en">Channels</a>
+      <a href="#services" class="ar">الخدمات</a><a href="#services" class="en">Services</a>
+      <a href="#contact" class="ar">تواصل</a><a href="#contact" class="en">Contact</a>
+    </nav>
+    <button class="lang" id="langBtn" type="button">EN</button>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="wrap">
+  <section class="hero" style="border-top:none">
+    <div>
+      <p class="eyebrow ar">السندباد</p>
+      <p class="eyebrow en">Al Sindbad</p>
+      <h1 class="ar">حكايات من كل مكان</h1>
+      <h1 class="en">Tales from everywhere</h1>
+      <p class="lede ar">السندباد بيت يلم ثلاث قنوات على يوتيوب، وشغل مونتاج وترجمة وكتابة سكريبت بيتعمل بإيد واحدة.</p>
+      <p class="lede en">Al Sindbad is a home for three YouTube channels, and for video editing, translation and scriptwriting done by one pair of hands.</p>
+      <div class="btns">
+        <a class="btn btn-solid" href="#channels"><span class="ar">شوف القنوات</span><span class="en">See the channels</span></a>
+        <a class="btn btn-ghost" href="#contact"><span class="ar">كلّمني</span><span class="en">Get in touch</span></a>
+      </div>
+    </div>
+    <div class="collage">
+      <figure class="c1"><img src="saQdeWifOJ4.jpg" alt=""></figure>
+      <figure class="c2"><img src="q1yS0MXL2I0.jpg" alt=""></figure>
+      <figure class="c3"><img src="tKLGoIOTOkQ.jpg" alt=""></figure>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="about">
+    <div class="sec-head">
+      <h2 class="ar">مين السندباد</h2><h2 class="en">Who is behind it</h2>
+      <span class="ar">تعريف</span><span class="en">About</span>
+    </div>
+    <div class="about">
+      <div>
+        <p class="ar">أنا محمد شعبان، من إسكندرية. بعمل فيديوهات وثائقية بالعربي والإنجليزي: بحث، وكتابة سكريبت، ومونتاج، وتعليق صوتي. القنوات اللي تحت كلها من شغلي، من أول الفكرة لحد آخر ثانية في الفيديو.</p>
+        <p class="ar">وبجانب القنوات، بقدّم خدمات مونتاج وترجمة وتفريغ وكتابة سكريبت لأصحاب القنوات والشركات، بالعربي والإنجليزي.</p>
+        <p class="en">I am Mohamed Shaban, from Alexandria, Egypt. I make documentary videos in Arabic and English: research, script, edit and narration. The channels below are my own work, from the first idea to the last second of the video.</p>
+        <p class="en">Alongside the channels I take on editing, translation, transcription and scriptwriting for creators and companies, in Arabic and English.</p>
+      </div>
+      <ul class="facts">
+        <li class="ar">ثلاث قنوات على يوتيوب، عربي وإنجليزي</li>
+        <li class="ar">مونتاج وثائقي وأسلوب ريلز، مع سبتايتل وتصحيح ألوان</li>
+        <li class="ar">ترجمة عربي ↔ إنجليزي، وتفريغ صوتي وملفات SRT</li>
+        <li class="ar">كتابة سكريبت مبني على بحث، مش على تخمين</li>
+        <li class="en">Three YouTube channels, in Arabic and English</li>
+        <li class="en">Documentary and short-form editing, with subtitles and colour work</li>
+        <li class="en">Arabic ↔ English translation, transcription and SRT files</li>
+        <li class="en">Scripts built on research, not guesswork</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="channels">
+    <div class="sec-head">
+      <h2 class="ar">القنوات</h2><h2 class="en">The channels</h2>
+      <span class="ar">على يوتيوب</span><span class="en">On YouTube</span>
+    </div>
+    <div class="chans">
+
+      <article class="chan">
+        <div class="chan-top">
+          <img src="av_archive.jpg" alt="">
+          <div>
+            <h3>الأرشيف المخفي</h3>
+            <div class="sub">Arabic · Mysteries</div>
+          </div>
+        </div>
+        <p class="ar">غرائب وألغاز وحكايات نادرة، بالعربي، بفيديو طويل وشورتس كل يوم.</p>
+        <p class="en">Strange cases, mysteries and rare stories, in Arabic, with long videos and daily shorts.</p>
+        <div class="shots"><img src="saQdeWifOJ4.jpg" alt=""><img src="sIffrImWrlA.jpg" alt=""></div>
+        <div class="go">
+          <a href="https://www.youtube.com/@Mohammedshaban1122" target="_blank" rel="noopener">YouTube ↗</a>
+          <a href="https://www.facebook.com/profile.php?id=61586618073971" target="_blank" rel="noopener">Facebook ↗</a>
+        </div>
+      </article>
+
+      <article class="chan">
+        <div class="chan-top">
+          <img src="av_plain.jpg" alt="">
+          <div>
+            <h3>The Plain Works</h3>
+            <div class="sub">English · Documentaries</div>
+          </div>
+        </div>
+        <p class="ar">وثائقيات وحكايات غريبة بالإنجليزي، بأسلوب كولاج ورقي قديم.</p>
+        <p class="en">Documentaries and strange stories in English, told in an archival paper-collage style.</p>
+        <div class="shots"><img src="tKLGoIOTOkQ.jpg" alt=""><img src="Lnr2pmAae0s.jpg" alt=""></div>
+        <div class="go">
+          <a href="https://www.youtube.com/@ThePlainWorks" target="_blank" rel="noopener">YouTube ↗</a>
+        </div>
+      </article>
+
+      <article class="chan">
+        <div class="chan-top">
+          <img src="av_mish.jpg" alt="">
+          <div>
+            <h3>مش عادي</h3>
+            <div class="sub">Arabic · Lists</div>
+          </div>
+        </div>
+        <p class="ar">أغرب عادات وحكايات العالم بالمصري، في قوائم مرسومة بشخصيات كرتونية.</p>
+        <p class="en">The strangest customs and stories of the world in Egyptian Arabic, as illustrated list videos.</p>
+        <div class="shots"><img src="q1yS0MXL2I0.jpg" alt=""><img src="Nw6BhtWX7FI.jpg" alt=""></div>
+        <div class="go">
+          <a href="https://www.youtube.com/@mish3ady" target="_blank" rel="noopener">YouTube ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="services">
+    <div class="sec-head">
+      <h2 class="ar">الخدمات</h2><h2 class="en">Services</h2>
+      <span class="ar">للعملاء</span><span class="en">For clients</span>
+    </div>
+    <div class="serv">
+      <div class="serv-item">
+        <div class="num">01</div>
+        <div>
+          <h3 class="ar">مونتاج فيديو</h3><h3 class="en">Video editing</h3>
+          <p class="ar">فيديو وثائقي أو ريل، مع سبتايتل وتصحيح ألوان ومكساج صوت.</p>
+          <p class="en">Documentary or short-form, with subtitles, colour and audio mixing.</p>
+        </div>
+      </div>
+      <div class="serv-item">
+        <div class="num">02</div>
+        <div>
+          <h3 class="ar">ترجمة</h3><h3 class="en">Translation</h3>
+          <p class="ar">عربي ↔ إنجليزي، وأي لغة إلى العربي بمراجعة كاملة.</p>
+          <p class="en">Arabic ↔ English, and any language into Arabic with full review.</p>
+        </div>
+      </div>
+      <div class="serv-item">
+        <div class="num">03</div>
+        <div>
+          <h3 class="ar">تفريغ ونسخ</h3><h3 class="en">Transcription</h3>
+          <p class="ar">تفريغ صوتي دقيق، وملفات SRT متزامنة مع الفيديو.</p>
+          <p class="en">Accurate transcription and SRT files timed to the video.</p>
+        </div>
+      </div>
+      <div class="serv-item">
+        <div class="num">04</div>
+        <div>
+          <h3 class="ar">كتابة سكريبت</h3><h3 class="en">Scriptwriting</h3>
+          <p class="ar">سكريبت لفيديو يوتيوب أو ريل، مبني على بحث ومصادر.</p>
+          <p class="en">Scripts for YouTube videos or reels, built on research and sources.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="contact" style="padding-top:24px">
+    <div class="contact">
+      <div>
+        <h2 class="ar">عندك شغل أو سؤال؟</h2><h2 class="en">Work or a question?</h2>
+        <p class="ar">ابعتلي على الإيميل، ولو عايز تشوف شغل قديم عندي على فيفر.</p>
+        <p class="en">Email me, and you can see past work on Fiverr.</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-solid" style="background:var(--sand);color:var(--ink)" href="mailto:mohammedshaban11221122@gmail.com">mohammedshaban11221122@gmail.com</a>
+        <a class="btn btn-ghost" href="https://www.fiverr.com/momomo1222" target="_blank" rel="noopener">Fiverr ↗</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<div class="wrap">
+  <footer>
+    <div style="display:flex;align-items:center;gap:10px">
+      <img class="mark" src="mark.png" alt="">
+      <span class="ar">السندباد · الإسكندرية، مصر</span>
+      <span class="en">Al Sindbad · Alexandria, Egypt</span>
+    </div>
+    <span class="ar">كل الصور والفيديوهات على الصفحة دي من شغل القنوات نفسه.</span>
+    <span class="en">All images on this page come from the channels' own work.</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('langBtn');
+  function setLang(l){
+    root.setAttribute('data-lang', l);
+    root.setAttribute('lang', l);
+    root.setAttribute('dir', l==='ar' ? 'rtl' : 'ltr');
+    btn.textContent = l==='ar' ? 'EN' : 'ع';
+    try{ localStorage.setItem('sindbad-lang', l); }catch(e){}
+  }
+  var q=''; try{ q=new URLSearchParams(location.search).get('lang')||''; }catch(e){}
+  var saved=q||'ar'; if(!q){ try{ saved=localStorage.getItem('sindbad-lang')||'ar'; }catch(e){} }
+  setLang(saved);
+  btn.addEventListener('click', function(){ setLang(root.getAttribute('data-lang')==='ar'?'en':'ar'); });
+})();
+</script>
+</body>
+</html>
